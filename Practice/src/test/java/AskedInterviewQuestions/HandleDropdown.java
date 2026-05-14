@@ -27,6 +27,7 @@ public class HandleDropdown
 		action.moveToElement(fashion).perform();
 		System.out.println("My first GitHub push from Eclipse");
 		driver.quit();
+		System.out.println("PR practice");
 		
 		
      }
