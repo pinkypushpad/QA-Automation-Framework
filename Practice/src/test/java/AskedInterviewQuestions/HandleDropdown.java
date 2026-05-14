@@ -25,6 +25,8 @@ public class HandleDropdown
 		Actions action = new Actions(driver);
 		WebElement fashion = driver.findElement(By.xpath("//span[text()='Fashion']"));
 		action.moveToElement(fashion).perform();
+		System.out.println("My first GitHub push from Eclipse");
+		driver.quit();
 		
 		
      }
