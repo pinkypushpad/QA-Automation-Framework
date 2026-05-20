@@ -19,5 +19,8 @@ public class FrequencyCount {
 		}
 		
 		System.out.print(counFreq);
+
+		
+		System.out.print(counFreq);
 	}
 }
